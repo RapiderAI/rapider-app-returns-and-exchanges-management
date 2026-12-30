@@ -32,7 +32,6 @@
       "domainName": "Rapider Commerce Suite",
       "domainKey": "COM",
       "datatableName": "ComLoyaltyMember",
-      "dataTableName": "ComLoyaltyMember",
       "sqlTableName": "com_loyalty_member",
       "isolationScope": "ENTERPRISE_SHARED",
       "titleFieldTemplate": "{{ id }}",
@@ -276,7 +275,6 @@
       "domainName": "Rapider Commerce Suite",
       "domainKey": "COM",
       "datatableName": "ComLoyaltyTier",
-      "dataTableName": "ComLoyaltyTier",
       "sqlTableName": "com_loyalty_tier",
       "isolationScope": "ENTERPRISE_SHARED",
       "titleFieldTemplate": "{{ name }}",
@@ -481,7 +479,6 @@
       "domainName": "Rapider Commerce Suite",
       "domainKey": "COM",
       "datatableName": "ComLoyaltyTransaction",
-      "dataTableName": "ComLoyaltyTransaction",
       "sqlTableName": "com_loyalty_transaction",
       "isolationScope": "ENTERPRISE_SHARED",
       "titleFieldTemplate": "{{ id }}",
@@ -717,7 +714,6 @@
       "domainName": "Rapider Commerce Suite",
       "domainKey": "COM",
       "datatableName": "ComMarketplaceOrderSync",
-      "dataTableName": "ComMarketplaceOrderSync",
       "sqlTableName": "com_marketplace_order_sync",
       "isolationScope": "ENTERPRISE_SHARED",
       "titleFieldTemplate": "{{ id }}",
@@ -945,7 +941,6 @@
       "domainName": "Rapider Commerce Suite",
       "domainKey": "COM",
       "datatableName": "ComPosTransaction",
-      "dataTableName": "ComPosTransaction",
       "sqlTableName": "com_pos_transaction",
       "isolationScope": "ENTERPRISE_SHARED",
       "titleFieldTemplate": "{{ name || id }}",
@@ -1119,7 +1114,6 @@
       "domainName": "Rapider Commerce Suite",
       "domainKey": "COM",
       "datatableName": "ComProduct",
-      "dataTableName": "ComProduct",
       "sqlTableName": "com_product",
       "isolationScope": "ENTERPRISE_SHARED",
       "titleFieldTemplate": "{{ name }}",
@@ -1254,7 +1248,16 @@
             "SERVICE",
             "SUBSCRIPTION_PLAN",
             "BUNDLE"
-          ]
+          ],
+          "jsonSchema": {
+            "enum": [
+              "PHYSICAL",
+              "DIGITAL",
+              "SERVICE",
+              "SUBSCRIPTION_PLAN",
+              "BUNDLE"
+            ]
+          }
         },
         {
           "name": "standardCost",
@@ -1442,7 +1445,6 @@
       "domainName": "Rapider Commerce Suite",
       "domainKey": "COM",
       "datatableName": "ComProductRatingSummary",
-      "dataTableName": "ComProductRatingSummary",
       "sqlTableName": "com_product_rating_summary",
       "isolationScope": "ENTERPRISE_SHARED",
       "titleFieldTemplate": "{{ id }}",
@@ -1667,7 +1669,6 @@
       "domainName": "Rapider Commerce Suite",
       "domainKey": "COM",
       "datatableName": "ComShippingLabel",
-      "dataTableName": "ComShippingLabel",
       "sqlTableName": "com_shipping_label",
       "isolationScope": "ENTERPRISE_SHARED",
       "titleFieldTemplate": "{{ id }}",
@@ -1933,7 +1934,6 @@
       "domainName": "Rapider Commerce Suite",
       "domainKey": "COM",
       "datatableName": "ComVariant",
-      "dataTableName": "ComVariant",
       "sqlTableName": "com_variant",
       "isolationScope": "ENTERPRISE_SHARED",
       "titleFieldTemplate": "{{ name || id }}",
@@ -2075,7 +2075,6 @@
       "domainName": "Rapider Finance Suite",
       "domainKey": "FIN",
       "datatableName": "FinInvoice",
-      "dataTableName": "FinInvoice",
       "sqlTableName": "fin_invoice",
       "isolationScope": "ENTERPRISE_SHARED_GOVERNED",
       "titleFieldTemplate": "{{ partnerName }} - {{ totalAmount }} {{ currency }}",
@@ -2338,7 +2337,14 @@
             "NONE",
             "IN_DISPUTE",
             "RESOLVED) (from accreceivable"
-          ]
+          ],
+          "jsonSchema": {
+            "enum": [
+              "NONE",
+              "IN_DISPUTE",
+              "RESOLVED) (from accreceivable"
+            ]
+          }
         },
         {
           "name": "eInvoiceClearanceStatus",
@@ -2358,7 +2364,15 @@
             "PENDING",
             "CLEARED",
             "REJECTED"
-          ]
+          ],
+          "jsonSchema": {
+            "enum": [
+              "NOT_REQUIRED",
+              "PENDING",
+              "CLEARED",
+              "REJECTED"
+            ]
+          }
         },
         {
           "name": "customerName",
@@ -2455,7 +2469,6 @@
       "domainName": "Rapider Finance Suite",
       "domainKey": "FIN",
       "datatableName": "FinPaymentIntent",
-      "dataTableName": "FinPaymentIntent",
       "sqlTableName": "fin_payment_intent",
       "isolationScope": "ENTERPRISE_SHARED_GOVERNED",
       "titleFieldTemplate": "{{ payeeName }} - {{ amount }} {{ currency }}",
@@ -2631,7 +2644,13 @@
           "options": [
             "INBOUND_COLLECTION",
             "OUTBOUND_PAYOUT) (unifies billing & payments"
-          ]
+          ],
+          "jsonSchema": {
+            "enum": [
+              "INBOUND_COLLECTION",
+              "OUTBOUND_PAYOUT) (unifies billing & payments"
+            ]
+          }
         },
         {
           "name": "accountId",
@@ -2675,7 +2694,17 @@
             "PAYROLL_RUN",
             "ORDER",
             "REFUND"
-          ]
+          ],
+          "jsonSchema": {
+            "enum": [
+              "INVOICE",
+              "SUPPLIER_BILL",
+              "EXPENSE_REPORT",
+              "PAYROLL_RUN",
+              "ORDER",
+              "REFUND"
+            ]
+          }
         },
         {
           "name": "currencyCode",
@@ -2786,7 +2815,6 @@
       "domainName": "Rapider Manufacturing Suite",
       "domainKey": "MFG",
       "datatableName": "MfgQualityInspection",
-      "dataTableName": "MfgQualityInspection",
       "sqlTableName": "mfg_quality_inspection",
       "isolationScope": "ENTERPRISE_SHARED",
       "titleFieldTemplate": "{{ name || code || id }}",
@@ -2936,7 +2964,6 @@
       "domainName": "Rapider Operations Suite",
       "domainKey": "OPS",
       "datatableName": "OpsCustomerOrder",
-      "dataTableName": "OpsCustomerOrder",
       "sqlTableName": "ops_customer_order",
       "isolationScope": "ENTERPRISE_SHARED",
       "titleFieldTemplate": "Order: ${{ totalAmount }} ({{ status }})",
@@ -3101,7 +3128,15 @@
             "PARTIAL",
             "FULFILLED",
             "RETURNED"
-          ]
+          ],
+          "jsonSchema": {
+            "enum": [
+              "UNFULFILLED",
+              "PARTIAL",
+              "FULFILLED",
+              "RETURNED"
+            ]
+          }
         },
         {
           "name": "invoiceId",
@@ -3297,7 +3332,6 @@
       "domainName": "Rapider Operations Suite",
       "domainKey": "OPS",
       "datatableName": "OpsInventoryItem",
-      "dataTableName": "OpsInventoryItem",
       "sqlTableName": "ops_inventory_item",
       "isolationScope": "ENTERPRISE_SHARED",
       "titleFieldTemplate": "{{ name }}",
@@ -3485,7 +3519,6 @@
       "domainName": "Rapider Operations Suite",
       "domainKey": "OPS",
       "datatableName": "OpsInventoryPosition",
-      "dataTableName": "OpsInventoryPosition",
       "sqlTableName": "ops_inventory_position",
       "isolationScope": "ENTERPRISE_SHARED",
       "titleFieldTemplate": "{{ id }}",
@@ -3662,7 +3695,6 @@
       "domainName": "Rapider Operations Suite",
       "domainKey": "OPS",
       "datatableName": "OpsReturnRequest",
-      "dataTableName": "OpsReturnRequest",
       "sqlTableName": "ops_return_request",
       "isolationScope": "ENTERPRISE_SHARED",
       "titleFieldTemplate": "{{ id }}",
@@ -3800,7 +3832,16 @@
             "DAMAGED_IN_TRANSIT",
             "CHANGED_MIND",
             "WARRANTY"
-          ]
+          ],
+          "jsonSchema": {
+            "enum": [
+              "DEFECTIVE",
+              "WRONG_SIZE",
+              "DAMAGED_IN_TRANSIT",
+              "CHANGED_MIND",
+              "WARRANTY"
+            ]
+          }
         },
         {
           "name": "resolutionType",
@@ -3820,7 +3861,15 @@
             "EXCHANGE",
             "STORE_CREDIT",
             "REPAIR) (from #130 ComReturnRequest"
-          ]
+          ],
+          "jsonSchema": {
+            "enum": [
+              "REFUND",
+              "EXCHANGE",
+              "STORE_CREDIT",
+              "REPAIR) (from #130 ComReturnRequest"
+            ]
+          }
         },
         {
           "name": "returnShipmentId",
@@ -4035,7 +4084,6 @@
       "domainName": "Rapider Operations Suite",
       "domainKey": "OPS",
       "datatableName": "OpsShipment",
-      "dataTableName": "OpsShipment",
       "sqlTableName": "ops_shipment",
       "isolationScope": "ENTERPRISE_SHARED",
       "titleFieldTemplate": "{{ id }}",
@@ -4304,7 +4352,6 @@
       "domainName": "Rapider Operations Suite",
       "domainKey": "OPS",
       "datatableName": "OpsSupplierProfile",
-      "dataTableName": "OpsSupplierProfile",
       "sqlTableName": "ops_supplier_profile",
       "isolationScope": "ENTERPRISE_SHARED",
       "titleFieldTemplate": "{{ name }}",
@@ -4606,7 +4653,6 @@
       "domainName": "Rapider Operations Suite",
       "domainKey": "OPS",
       "datatableName": "OpsTrackingEvent",
-      "dataTableName": "OpsTrackingEvent",
       "sqlTableName": "ops_tracking_event",
       "isolationScope": "ENTERPRISE_SHARED",
       "titleFieldTemplate": "{{ id }}",
@@ -4802,7 +4848,6 @@
       "domainName": "Rapider Operations Suite",
       "domainKey": "OPS",
       "datatableName": "OpsWarehouseTask",
-      "dataTableName": "OpsWarehouseTask",
       "sqlTableName": "ops_warehouse_task",
       "isolationScope": "ENTERPRISE_SHARED",
       "titleFieldTemplate": "{{ id }}",
@@ -4979,7 +5024,6 @@
       "domainName": "Rapider Customer Support Suite",
       "domainKey": "SUP",
       "datatableName": "SupTicket",
-      "dataTableName": "SupTicket",
       "sqlTableName": "sup_ticket",
       "isolationScope": "ENTERPRISE_SHARED",
       "titleFieldTemplate": "{{ subject }} - {{ status }}",
@@ -5140,7 +5184,18 @@
             "FIELD_SERVICE",
             "SOCIAL",
             "API"
-          ]
+          ],
+          "jsonSchema": {
+            "enum": [
+              "PORTAL",
+              "EMAIL",
+              "CHAT",
+              "VOICE",
+              "FIELD_SERVICE",
+              "SOCIAL",
+              "API"
+            ]
+          }
         },
         {
           "name": "queueId",
@@ -5282,7 +5337,6 @@
       "domainName": "Rapider Commerce Suite",
       "domainKey": "COM",
       "datatableName": "ComReturnPolicy",
-      "dataTableName": "ComReturnPolicy",
       "sqlTableName": "com_return_policy",
       "isolationScope": "ENTERPRISE_SHARED",
       "titleFieldTemplate": "{{ name }}",
@@ -5636,7 +5690,6 @@
       "domainName": "Rapider Commerce Suite",
       "domainKey": "COM",
       "datatableName": "ComReturnLine",
-      "dataTableName": "ComReturnLine",
       "sqlTableName": "com_return_line",
       "isolationScope": "ENTERPRISE_SHARED",
       "titleFieldTemplate": "{{ id }}",
@@ -6001,7 +6054,6 @@
       "domainName": "Rapider Commerce Suite",
       "domainKey": "COM",
       "datatableName": "ComReturnInspection",
-      "dataTableName": "ComReturnInspection",
       "sqlTableName": "com_return_inspection",
       "isolationScope": "ENTERPRISE_SHARED",
       "titleFieldTemplate": "{{ id }}",
@@ -6355,7 +6407,6 @@
       "domainName": "Rapider Commerce Suite",
       "domainKey": "COM",
       "datatableName": "ComExchangeSettlement",
-      "dataTableName": "ComExchangeSettlement",
       "sqlTableName": "com_exchange_settlement",
       "isolationScope": "ENTERPRISE_SHARED",
       "titleFieldTemplate": "{{ id }}",
@@ -6760,7 +6811,6 @@
       "domainName": "Rapider Commerce Suite",
       "domainKey": "COM",
       "datatableName": "ComStoreCreditVoucher",
-      "dataTableName": "ComStoreCreditVoucher",
       "sqlTableName": "com_store_credit_voucher",
       "isolationScope": "ENTERPRISE_SHARED",
       "titleFieldTemplate": "{{ id }}",
@@ -7085,7 +7135,6 @@
       "domainName": "Rapider Commerce Suite",
       "domainKey": "COM",
       "datatableName": "ComVendorReturnClaim",
-      "dataTableName": "ComVendorReturnClaim",
       "sqlTableName": "com_vendor_return_claim",
       "isolationScope": "ENTERPRISE_SHARED",
       "titleFieldTemplate": "{{ id }}",
@@ -7398,7 +7447,6 @@
       "name": "ComReturnRequest",
       "title": "ComReturnRequest",
       "datatableName": "ComReturnRequest",
-      "dataTableName": "ComReturnRequest",
       "fields": [
         {
           "name": "id",
@@ -7672,7 +7720,8 @@
           "isArray": false
         }
       ],
-      "relations": []
+      "relations": [],
+      "domainKey": "COM"
     }
   ],
   "webPages": [
@@ -7689,7 +7738,8 @@
       "pageTitle": "Returns & Retention Center",
       "type": "AppPage",
       "displayOnMenu": true,
-      "description": "countSWR/findSWR KPI cards (Retained Revenue %, Exchange + Bonus Credit $ vs. Cash Refund $, Awaiting Dock Inspection, Overdue Instant Exchanges, Return Rate %), top return reasons chart."
+      "description": "countSWR/findSWR KPI cards (Retained Revenue %, Exchange + Bonus Credit $ vs. Cash Refund $, Awaiting Dock Inspection, Overdue Instant Exchanges, Return Rate %), top return reasons chart.",
+      "enabled": true
     },
     {
       "name": "RMA & Exchange Queue",
@@ -7704,7 +7754,8 @@
       "pageTitle": "RMA & Exchange Queue",
       "type": "AppPage",
       "displayOnMenu": true,
-      "description": "Bulk findSWR table & <rapider-kanban> board (REQUESTED, AUTHORIZED_AWAITING_DROP, IN_TRANSIT, DOCK_RECEIVED, INSPECTED, SETTLED, DISPUTED_HOLD), #activeFilterTagsBar, CS-assisted New RMA drawer, clickable RMA # -> rma-detail."
+      "description": "Bulk findSWR table & <rapider-kanban> board (REQUESTED, AUTHORIZED_AWAITING_DROP, IN_TRANSIT, DOCK_RECEIVED, INSPECTED, SETTLED, DISPUTED_HOLD), #activeFilterTagsBar, CS-assisted New RMA drawer, clickable RMA # -> rma-detail.",
+      "enabled": true
     },
     {
       "name": "Exchanges, Credits & Refunds",
@@ -7719,7 +7770,8 @@
       "pageTitle": "Exchanges, Credits & Refunds",
       "type": "AppPage",
       "displayOnMenu": true,
-      "description": "ComExchangeSettlement & ComStoreCreditVoucher ledger showing Resolution Type (VARIANT_SWAP, SHOP_NOW_UPSELL, BONUS_CREDIT, CASH_REFUND), Instant-Exchange card hold countdowns, and clickable Settlement # -> settlement-detail."
+      "description": "ComExchangeSettlement & ComStoreCreditVoucher ledger showing Resolution Type (VARIANT_SWAP, SHOP_NOW_UPSELL, BONUS_CREDIT, CASH_REFUND), Instant-Exchange card hold countdowns, and clickable Settlement # -> settlement-detail.",
+      "enabled": true
     },
     {
       "name": "Dock Receiving & Grading Bench",
@@ -7734,7 +7786,8 @@
       "pageTitle": "Dock Receiving & Grading Bench",
       "type": "AppPage",
       "displayOnMenu": true,
-      "description": "Barcode-first warehouse grading station: scan return label / RMA QR -> verify serial/SKU -> capture condition photo -> click Grade A Sellable / Grade B Open-Box / Refurbish / RTV / Scrap / Empty-Box Fraud."
+      "description": "Barcode-first warehouse grading station: scan return label / RMA QR -> verify serial/SKU -> capture condition photo -> click Grade A Sellable / Grade B Open-Box / Refurbish / RTV / Scrap / Empty-Box Fraud.",
+      "enabled": true
     },
     {
       "name": "In-Store BORIS Drop-Off Desk",
@@ -7749,7 +7802,8 @@
       "pageTitle": "In-Store BORIS Drop-Off Desk",
       "type": "AppPage",
       "displayOnMenu": true,
-      "description": "Store-associate counter lookup by QR, Order #, or <rapider-phone-input>, visual condition check, instant replacement/credit release, and store-stock absorption vs. DC transfer bag tag."
+      "description": "Store-associate counter lookup by QR, Order #, or <rapider-phone-input>, visual condition check, instant replacement/credit release, and store-stock absorption vs. DC transfer bag tag.",
+      "enabled": true
     },
     {
       "name": "Abuse Quarantine & RTV Claims",
@@ -7764,7 +7818,8 @@
       "pageTitle": "Abuse Quarantine & RTV Claims",
       "type": "AppPage",
       "displayOnMenu": true,
-      "description": "Dual workbench for flagged wardrobing / serial-returner / WRONG_EMPTY_BOX_FRAUD holds (linked Home WorkItems) and supplier ComVendorReturnClaim RTV batches."
+      "description": "Dual workbench for flagged wardrobing / serial-returner / WRONG_EMPTY_BOX_FRAUD holds (linked Home WorkItems) and supplier ComVendorReturnClaim RTV batches.",
+      "enabled": true
     },
     {
       "name": "Return Windows, Fees & Keep-It",
@@ -7779,7 +7834,8 @@
       "pageTitle": "Return Windows, Fees & Keep-It",
       "type": "AppPage",
       "displayOnMenu": true,
-      "description": "ComReturnPolicy configurator: standard/VIP/holiday windows, FINAL_SALE rules, Bonus Credit +$ / +% tiers, label/restocking fees, and Keep-Item economic threshold calculator."
+      "description": "ComReturnPolicy configurator: standard/VIP/holiday windows, FINAL_SALE rules, Bonus Credit +$ / +% tiers, label/restocking fees, and Keep-Item economic threshold calculator.",
+      "enabled": true
     },
     {
       "name": "Self-Serve & Gift Portal Studio",
@@ -7794,7 +7850,8 @@
       "pageTitle": "Self-Serve & Gift Portal Studio",
       "type": "AppPage",
       "displayOnMenu": true,
-      "description": "Reason/sub-reason taxonomy manager, mandatory photo-proof toggles, #128 AI size-swap advisor toggle, and blind gift-return experience preview."
+      "description": "Reason/sub-reason taxonomy manager, mandatory photo-proof toggles, #128 AI size-swap advisor toggle, and blind gift-return experience preview.",
+      "enabled": true
     },
     {
       "name": "SKU Return & Sizing Intelligence",
@@ -7809,7 +7866,8 @@
       "pageTitle": "SKU Return & Sizing Intelligence",
       "type": "AppPage",
       "displayOnMenu": true,
-      "description": "Variant-level return rate %, TOO_SMALL / TOO_LARGE / DEFECTIVE heatmaps, Keep-Item freight savings ($ & kgCO2e), and high-return SKU merchandising alerts."
+      "description": "Variant-level return rate %, TOO_SMALL / TOO_LARGE / DEFECTIVE heatmaps, Keep-Item freight savings ($ & kgCO2e), and high-return SKU merchandising alerts.",
+      "enabled": true
     },
     {
       "name": "RMA, Line & Tracking Inspector",
@@ -7824,7 +7882,8 @@
       "pageTitle": "RMA, Line & Tracking Inspector",
       "type": "AppPage",
       "displayOnMenu": false,
-      "description": "Full ComReturnRequest 360: original OpsCustomerOrder lines, uploaded customer photos, #127 return label & scan timeline, linked ComReturnInspection grades, replacement order link, and Back to RMAs."
+      "description": "Full ComReturnRequest 360: original OpsCustomerOrder lines, uploaded customer photos, #127 return label & scan timeline, linked ComReturnInspection grades, replacement order link, and Back to RMAs.",
+      "enabled": true
     },
     {
       "name": "Condition Grading & Putaway View",
@@ -7839,7 +7898,8 @@
       "pageTitle": "Condition Grading & Putaway View",
       "type": "AppPage",
       "displayOnMenu": false,
-      "description": "Detailed ComReturnInspection record showing dock photos, serial match verification, triggered OpsWarehouseTask / MfgQualityInspection links, and fraud dispute evidence packet."
+      "description": "Detailed ComReturnInspection record showing dock photos, serial match verification, triggered OpsWarehouseTask / MfgQualityInspection links, and fraud dispute evidence packet.",
+      "enabled": true
     },
     {
       "name": "Financial Pro-Rata & Hold Detail",
@@ -7854,7 +7914,8 @@
       "pageTitle": "Financial Pro-Rata & Hold Detail",
       "type": "AppPage",
       "displayOnMenu": false,
-      "description": "Exact Decimal128 line-by-line calculation (Original Paid - Pro-Rata Discount - Label Fee + Bonus Credit - Replacement Basket = Net Refund / Upsell), FinPaymentIntent hold status, and FinInvoice credit memo link."
+      "description": "Exact Decimal128 line-by-line calculation (Original Paid - Pro-Rata Discount - Label Fee + Bonus Credit - Replacement Basket = Net Refund / Upsell), FinPaymentIntent hold status, and FinInvoice credit memo link.",
+      "enabled": true
     }
   ],
   "workflows": [],
@@ -8041,5 +8102,223 @@
       "displayOnMenu": false,
       "description": "Exact Decimal128 line-by-line calculation (Original Paid - Pro-Rata Discount - Label Fee + Bonus Credit - Replacement Basket = Net Refund / Upsell), FinPaymentIntent hold status, and FinInvoice credit memo link."
     }
-  ]
+  ],
+  "developBuild": {
+    "version": "develop",
+    "buildNumber": "1798608183434",
+    "commitMessage": "feat(design-preview): publish Stage 1 UI preview pages for live review (pre-Stage 2 QA)",
+    "commitDate": "2026-12-30T05:22:05Z",
+    "asyncTemplatesSha": "",
+    "pageShas": {
+      "index.html": "d556b511607fd3bef8d3ce98b21646b1c1568d82",
+      "pages/boris-intake/boris-intake.html": "ec71a182aed14b0c01915c769cada7b45ff35284",
+      "pages/dashboard/dashboard.html": "21fe359b8588817cc26e0bb89c311547293a91ca",
+      "pages/dock-inspection/dock-inspection.html": "59c6726a33d685f1cffe1e985893ad35d993ee47",
+      "pages/fraud-and-claims/fraud-and-claims.html": "5fa21f0bdfb3abc5299a4539e85a94b6576f8b79",
+      "pages/inspection-detail/inspection-detail.html": "8d8245e1df07836e873cc35f7e446e3dee905a9f",
+      "pages/policies/policies.html": "a424d5c343a37a6c159a3569bb92a362a882a399",
+      "pages/portal-config/portal-config.html": "9675145e91f59ab9ab6d6bc4f7c040b5968f23e0",
+      "pages/rma-detail/rma-detail.html": "5704aa685399d4c663767df85773175f9966b889",
+      "pages/rmas/rmas.html": "93513254b58bbe50863292566b42ef431e418944",
+      "pages/settlement-detail/settlement-detail.html": "e2af4d383539d5ba3dba43319d7619acbff1a878",
+      "pages/settlements-and-credits/settlements-and-credits.html": "c7054200492dfc5dcf49edd0ea5a4ffdb8960167",
+      "pages/sku-return-analytics/sku-return-analytics.html": "4b0f5d27a970eaa86cdd93d6f94126c539f58652"
+    },
+    "assetShas": {
+      ".agents/rules/app-data-models.md": "4731dc7d8a4cb908c45a1ebe971a74eb114e3297",
+      ".agents/rules/app-definition.md": "1480d6698ec378dde143554cc934cd1a96ad8c0b",
+      ".agents/rules/app-metadata.md": "d6c0d01a60ad1946daa6431ef932d3c66663f49b",
+      ".agents/rules/app-page-html.md": "f675b409e483595535a4bfb8198ad6361fc0f349",
+      ".agents/rules/app-page.md": "f876707020cc2a2a389b6b5b01e47f8b71926537",
+      ".agents/rules/app-qa-workflow.md": "a57f9576066f2381d70e4da5d9621c6b4121a4fd",
+      ".agents/rules/app-sample-data.md": "085f5ea83197197c728372a60e9d7f4b076b883f",
+      ".agents/rules/qa-passes/pass-01-routing.md": "7eab6906c9304096779528cd4cd3891421d22b45",
+      ".agents/rules/qa-passes/pass-02-swr.md": "0f3523edc2e4dbefdeed771d2b60cc68fa653793",
+      ".agents/rules/qa-passes/pass-03-data-models.md": "29cd7b5858727e442a3a76c75b9130e781550ddc",
+      ".agents/rules/qa-passes/pass-04-modals.md": "d1ddacfb8019f37fc954f7ca3fdfd3b5562abbe2",
+      ".agents/rules/qa-passes/pass-05-drawers.md": "d228c52e6ccc8aafedfd060b9813c37989d6c272",
+      ".agents/rules/qa-passes/pass-06-responsive.md": "b70f1c866bb63b999ac30d3bddec9f48e229180f",
+      ".agents/rules/qa-passes/pass-07-themes.md": "3a251a8a24596ad792d8832117109d44434c662f",
+      ".agents/rules/qa-passes/pass-08-notifications.md": "dba3b8bda7fc51962875df0cd9c4371eb44360b2",
+      ".agents/rules/qa-passes/pass-09-payloads.md": "40cc4b8c4c7d20373c977d77898ab7c5885b157a",
+      ".agents/rules/qa-passes/pass-10-components.md": "69d11aba4824432be812ec20205ec974b2456bff",
+      ".agents/rules/qa-passes/pass-11-e2e-expectations.md": "0440f4464e79438b2185c654c2a40381c1a869fc",
+      ".agents/rules/qa-passes/pass-12-asset-externalization.md": "3d3884916d6332b1e8fc75ed34dfc1c02c7fd820",
+      ".agents/rules/qa-passes/pass-13-manifest-sync.md": "368fdb29dfde4bb65ce94f0db044f3392467c7e9",
+      ".agents/rules/qa-passes/pass-14-ui-states.md": "4ee89a8287806972922acee628b08c7b6fcd2838",
+      ".agents/rules/qa-passes/pass-15-security.md": "55c8ec9444c503e2451ecf3327b496d1a188a769",
+      ".agents/rules/qa-passes/pass-16-accessibility.md": "b6e692cb5787217c84a5b75db7c27595ef31757b",
+      ".agents/rules/qa-passes/pass-17-input-formatting.md": "87102dff8a1b81022229e264827510e3903d59ee",
+      ".agents/rules/qa-passes/pass-18-kanban-list-views.md": "1b6d0ccc18c3f7fb5cf8d163a58df30abb44b010",
+      ".agents/rules/qa-passes/pass-19-ui-best-practices.md": "e1f56c6e8569bac8c2be634e48febb2ae101b9e3",
+      ".agents/rules/qa-passes/pass-20-search-filters.md": "dd9b64cf122ac5b2594bf4847e0a0848e8f3dfc3",
+      ".agents/rules/qa-passes/pass-21-collapsible-suite-sidebar.md": "c1d7bbe00b914763768854db01b1208077070cf9",
+      ".agents/rules/qa-passes/pass-22-domain-fidelity-anti-clone.md": "1b3f04326b6b29dde7bab4e99ff36bb556d107ec",
+      ".agents/rules/suite-sidebar-navigation.md": "b2b03ae4b0927dc68c7b675b0792c8e9fa98e0c8",
+      ".agents/skills/rapider-design-guided-page-evolution/SKILL.md": "ce9a619ad06ad68306ccebc9e2f7605d226eb9f5",
+      ".agents/skills/rapider-design-guided-page-evolution/references/design-token-and-component-mapping.md": "c1a9db7d2e923237aac2200f82f31fa7aa6e8667",
+      ".agents/skills/rapider-modern-saas-page-craft/SKILL.md": "51d2ab20f74fe4c76282b49672b8828bccd841e2",
+      ".cursorrules": "21b52e50933ef5f3ef85802f76bdd971a8b2e25f",
+      ".windsurfrules": "21b52e50933ef5f3ef85802f76bdd971a8b2e25f",
+      "AGENTS.md": "5afedee2ee4b500ec10aa4a07fcefdb242c7383d",
+      "README.md": "e5c676afec2b5052e7f5f5a6d0e5258526e9ef26",
+      "agent_prompts.md": "6afa8f92079f0ba2b65b0067b76d20b7e6460275",
+      "app.build.json": "381a098be7097f2c70692679a3836311c43241ac",
+      "app.build.schema.json": "40e00b3bd74cd88076ce9c01f9a297720484f8cc",
+      "app.manifest.json": "475b53337573aa262f8a80c30d9a3587e5a33b31",
+      "assets/themes/rapider-design-system.css": "15b5659253050a3f26bd8c88d7c6095d98607ce9",
+      "assets/themes/rapider-tailwind-theme.css": "0a8822d897677ae06e6c8721e421d9b51ac05a41",
+      "assets/themes/theme-amber-gold.css": "b0492379a51be217da88eb734536f43a69b6b65b",
+      "assets/themes/theme-crimson-rose.css": "ec0f75893ba42c65e45e06e151560c93581f6adc",
+      "assets/themes/theme-default.css": "7133935dc6d476f2d02b40dee887d4dbe0096a39",
+      "assets/themes/theme-emerald-ledger.css": "116ce78ee1ca47803f5676c4051e07100c54b9df",
+      "assets/themes/theme-graphite-minimal.css": "505813063647fbbf21b9c046d45349e6ee30b99b",
+      "assets/themes/theme-nordic-cyan.css": "5d44b0bb1c69c77d33fc1a98adbf7d494e8b474a",
+      "assets/themes/theme-obsidian-compact.css": "eecb44185e6e651bae600bf248299b01ceca770e",
+      "assets/themes/theme-plum-berry.css": "b636487e05efebb3e68d34e336dbfb3ceffd5543",
+      "assets/themes/theme-sage-botanical.css": "ce8eee178b69c49bdb12e9e2007909d4e49bafc3",
+      "assets/themes/theme-sapphire-trust.css": "7af40925095db3efd0894638006219fc28398a87",
+      "assets/themes/theme-teal-horizon.css": "465ba6a6127f7295bbaaba0645f3e2785654a78f",
+      "assets/themes/theme-terracotta-warm.css": "aa912d34fcd6efa35f16bda47eac3c4ac6d12f86",
+      "assets/themes/themes.json": "bcf114076d3bb3bbdf67ce8ebefde15a00c1e400",
+      "data/sample-data.json": "e193f4230c0289d8deaba9d3bf4d4ec1dccaed5c",
+      "index.html": "d556b511607fd3bef8d3ce98b21646b1c1568d82",
+      "pages/boris-intake/boris-intake.html": "ec71a182aed14b0c01915c769cada7b45ff35284",
+      "pages/dashboard/dashboard.html": "21fe359b8588817cc26e0bb89c311547293a91ca",
+      "pages/dock-inspection/dock-inspection.html": "59c6726a33d685f1cffe1e985893ad35d993ee47",
+      "pages/fraud-and-claims/fraud-and-claims.html": "5fa21f0bdfb3abc5299a4539e85a94b6576f8b79",
+      "pages/inspection-detail/inspection-detail.html": "8d8245e1df07836e873cc35f7e446e3dee905a9f",
+      "pages/policies/policies.html": "a424d5c343a37a6c159a3569bb92a362a882a399",
+      "pages/portal-config/portal-config.html": "9675145e91f59ab9ab6d6bc4f7c040b5968f23e0",
+      "pages/rma-detail/rma-detail.html": "5704aa685399d4c663767df85773175f9966b889",
+      "pages/rmas/rmas.html": "93513254b58bbe50863292566b42ef431e418944",
+      "pages/settlement-detail/settlement-detail.html": "e2af4d383539d5ba3dba43319d7619acbff1a878",
+      "pages/settlements-and-credits/settlements-and-credits.html": "c7054200492dfc5dcf49edd0ea5a4ffdb8960167",
+      "pages/sku-return-analytics/sku-return-analytics.html": "4b0f5d27a970eaa86cdd93d6f94126c539f58652",
+      "rapider-idea-request.md": "b340d6dfaedb2f2c602bbe81170559ede3b89fc8",
+      "rapider-sow.md": "b340d6dfaedb2f2c602bbe81170559ede3b89fc8",
+      "run-sync.sh": "d56c51f081a4bfced00a2db8801a9613fb009e24",
+      "sample-data.json": "e4f1b3ba82c7a7fcde71e0da020344004e1d9811",
+      "update-ai-rules.sh": "1b1f313eb61a7b98e29e44b59d99f00e82a33b4d"
+    },
+    "manifestUrl": "https://rapider.nyc3.cdn.digitaloceanspaces.com/app/fd6fa554-3e15-4d18-94ab-8b1f0f7f944d/develop/manifest.json?b=1798608183434",
+    "rawManifestUrl": "https://rapider.nyc3.cdn.digitaloceanspaces.com/app/fd6fa554-3e15-4d18-94ab-8b1f0f7f944d/develop/manifest.json",
+    "schemaBundleUrl": "https://rapider.nyc3.cdn.digitaloceanspaces.com/app/fd6fa554-3e15-4d18-94ab-8b1f0f7f944d/develop/schema-bundle.json?b=1798608183434",
+    "updatedAt": "2026-12-30T05:23:09.040Z",
+    "pagesCount": 12,
+    "dataModelsUpdatedAt": "2026-12-30T05:23:10.996Z"
+  },
+  "githubRepo": {
+    "name": "rapider-app-returns-and-exchanges-management"
+  },
+  "pipeline": {
+    "currentStage": "app-metadata-completed",
+    "statusLabel": "Architecture Manifested",
+    "currentStep": 6,
+    "totalSteps": 14,
+    "progressPercent": 42,
+    "message": "Synchronized from GitHub application manifest",
+    "version": null,
+    "updatedAt": "2026-11-02T09:50:27.332Z",
+    "milestones": [
+      {
+        "key": "submitted",
+        "label": "Idea Submitted",
+        "icon": "fas fa-lightbulb",
+        "status": "completed",
+        "description": "App concept and requirements registered."
+      },
+      {
+        "key": "approved",
+        "label": "Community Approved",
+        "icon": "fas fa-check-circle",
+        "status": "completed",
+        "description": "Idea reviewed, vetted, and approved by community/admins."
+      },
+      {
+        "key": "sow_plan",
+        "label": "SOW & Implementation Plan",
+        "icon": "fas fa-file-contract",
+        "status": "completed",
+        "description": "Requirements analyzed and architecture roadmap generated."
+      },
+      {
+        "key": "sow_approved",
+        "label": "SOW Community Approval",
+        "icon": "fas fa-user-check",
+        "status": "completed",
+        "description": "Human in the loop: Scope of work and architecture roadmap approved by community."
+      },
+      {
+        "key": "queued",
+        "label": "Queued for Build",
+        "icon": "fas fa-layer-group",
+        "status": "completed",
+        "description": "Waiting in line for autonomous agent harness pipeline."
+      },
+      {
+        "key": "manifest",
+        "label": "Architecture Manifested",
+        "icon": "fas fa-cubes",
+        "status": "completed",
+        "description": "GitHub repository and application manifest scaffolded."
+      },
+      {
+        "key": "data_models",
+        "label": "Data Schemas & API Models",
+        "icon": "fas fa-database",
+        "status": "pending",
+        "description": "Data schemas, API definitions, and entity relations generated."
+      },
+      {
+        "key": "backend_api",
+        "label": "Database & API Development",
+        "icon": "fas fa-network-wired",
+        "status": "pending",
+        "description": "Isolated database, OpenAPI endpoints, and mock records implemented."
+      },
+      {
+        "key": "frontend",
+        "label": "Frontend UI Built",
+        "icon": "fas fa-paint-brush",
+        "status": "pending",
+        "description": "Responsive HTML layouts, web components, and pages constructed."
+      },
+      {
+        "key": "workflows",
+        "label": "Workflows & Functions",
+        "icon": "fas fa-diagram-project",
+        "status": "pending",
+        "description": "Rapider workflows, lambda functions, AI step functions, and pub/sub events integrated."
+      },
+      {
+        "key": "testing",
+        "label": "End-to-End Testing",
+        "icon": "fas fa-vial-circle-check",
+        "status": "pending",
+        "description": "Automated test suite, scenario runs, and smoke tests verified."
+      },
+      {
+        "key": "qa_approved",
+        "label": "Release Community Approval",
+        "icon": "fas fa-user-shield",
+        "status": "pending",
+        "description": "Human in the loop: Test results, QA verification, and pre-release build approved by community."
+      },
+      {
+        "key": "versioning",
+        "label": "Version Released",
+        "icon": "fas fa-rocket",
+        "status": "pending",
+        "description": "Immutable release version tagged with locked changelog."
+      },
+      {
+        "key": "deployment",
+        "label": "Live Cloud Deployment",
+        "icon": "fas fa-cloud-upload-alt",
+        "status": "pending",
+        "description": "Application deployed to cloud and available for workspace install."
+      }
+    ]
+  }
 }
